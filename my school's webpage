@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Long Field Spencer Academy</title>
+</head>
+<body>
+    <center>
+        <h1>Long Field Spencer Academy</h1>
+    </center>
+    <h4>How many students are enrolled at the school?</h4>
+    There is currently almost <mark>900</mark> sutdents enrolled here.
+    <br>
+    <h4>Who is the current principal?</h4>
+    <del>The current principle is called Chris.</del>
+    <br>
+    <h4>What education board is the school registered to?</h4>
+    Long Field is current registered to the <b>Spencer Academy Trust.</b>
+    <br>
+    <h6>What is the address?</h6>
+    <del><b>Ambleside Way, Off Leicester Road, Melton Mowbray, Leicestershire, LE13 0BN.</b></del>
+</body>
+</html>
